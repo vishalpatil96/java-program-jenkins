@@ -4,7 +4,7 @@ public class Main{
         System.out.println("This is java program");
         System.out.println("Hello I am vishal");    
         Student student = new Student();
-        System.out.println(student.getStudent())
+        System.out.println(student.getStudent());
          }
 
 }   
