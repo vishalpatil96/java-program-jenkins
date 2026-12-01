@@ -5,6 +5,6 @@ public class Student{
     }
 
     public String getStudent(){
-        System.out.println("getting student");
+        return "getting student";
     }
 }
