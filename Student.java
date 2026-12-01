@@ -4,7 +4,7 @@ public class Student{
         System.out.println("creating student object");
     }
 
-    getStudent(){
+    public String getStudent(){
         System.out.println("getting student");
     }
 }
